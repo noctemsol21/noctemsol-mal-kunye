@@ -86,7 +86,7 @@
 #list_surround #more30::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more30::after {content:"Shinseiki Evangelion" "\A " "Neon Genesis Evangelion" "\A " "新世紀エヴァンゲリオン" "\A " "NGE, Evangelion (1995)" "\A " "Avant Garde, Award Winning, Drama, Sci-Fi, Suspense" "\A " "Mecha, Psychological" "\A " "Gainax, Tatsunoko Production" "\A " "TV · 26 episodes · 1995 · fall" "\A " "8.37 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more30::after {content:"Shinseiki Evangelion" "\A " "Neon Genesis Evangelion" "\A " "新世紀エヴァンゲリオン" "\A " "NGE, Evangelion (1995)" "\A " "Avant Garde, Award Winning, Drama, Sci-Fi, Suspense" "\A " "Mecha, Psychological" "\A " "Gainax, Tatsunoko Production" "\A " "TV · 26 episodes · 1995 · fall" "\A " "8.38 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 32 */
@@ -102,7 +102,7 @@
 #list_surround #more32::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more32::after {content:"Shinseiki Evangelion Movie: Air/Magokoro wo, Kimi ni" "\A " "Neon Genesis Evangelion: The End of Evangelion" "\A " "新世紀エヴァンゲリオン劇場版 Air / まごころを, 君に" "\A " "Shinseiki Evangelion Gekijouban: The End of Evangelion, EoE" "\A " "Avant Garde, Drama, Sci-Fi, Suspense" "\A " "Mecha, Psychological" "\A " "Gainax, Production I.G" "\A " "Movie · 1 episodes" "\A " "8.57 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more32::after {content:"Shinseiki Evangelion Movie: Air/Magokoro wo, Kimi ni" "\A " "Neon Genesis Evangelion: The End of Evangelion" "\A " "新世紀エヴァンゲリオン劇場版 Air / まごころを, 君に" "\A " "Shinseiki Evangelion Gekijouban: The End of Evangelion, EoE" "\A " "Avant Garde, Drama, Sci-Fi, Suspense" "\A " "Mecha, Psychological" "\A " "Gainax, Production I.G" "\A " "Movie · 1 episodes" "\A " "8.58 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 33 */
@@ -246,7 +246,7 @@
 #list_surround #more226::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more226::after {content:"Elfen Lied" "\A " "Elfen Lied" "\A " "エルフェンリート" "\A " "Elfen Song, Elfic Song, Elf Song" "\A " "Action, Drama, Horror, Romance, Suspense" "\A " "Gore, Psychological, Super Power, Seinen" "\A " "Arms" "\A " "TV · 13 episodes · 2004 · summer" "\A " "7.45 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more226::after {content:"Elfen Lied" "\A " "Elfen Lied" "\A " "エルフェンリート" "\A " "Elfen Song, Elfenlied, Elfic Song, Elf Song" "\A " "Action, Drama, Horror, Romance, Suspense" "\A " "Gore, Psychological, Super Power, Seinen" "\A " "Arms" "\A " "TV · 13 episodes · 2004 · summer" "\A " "7.45 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 227 */
@@ -326,7 +326,7 @@
 #list_surround #more269::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more269::after {content:"Bleach" "\A " "Bleach" "\A " "BLEACH - ブリーチ -" "\A " "—" "\A " "Action, Adventure, Supernatural" "\A " "Shounen" "\A " "Studio Pierrot" "\A " "TV · 366 episodes · 2004 · fall" "\A " "8.00 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more269::after {content:"Bleach" "\A " "Bleach" "\A " "BLEACH - ブリーチ -" "\A " "—" "\A " "Action, Adventure, Supernatural" "\A " "Shounen" "\A " "Studio Pierrot" "\A " "TV · 366 episodes · 2004 · fall" "\A " "8.01 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 270 */
@@ -1478,7 +1478,7 @@
 #list_surround #more9253::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more9253::after {content:"Steins;Gate" "\A " "Steins;Gate" "\A " "STEINS;GATE" "\A " "—" "\A " "Drama, Sci-Fi, Suspense" "\A " "Psychological, Time Travel" "\A " "White Fox" "\A " "TV · 24 episodes · 2011 · spring" "\A " "9.07 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more9253::after {content:"Steins;Gate" "\A " "Steins;Gate" "\A " "STEINS;GATE" "\A " "—" "\A " "Drama, Sci-Fi, Suspense" "\A " "Adult Cast, Psychological, Time Travel" "\A " "White Fox" "\A " "TV · 24 episodes · 2011 · spring" "\A " "9.07 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 9260 */
@@ -1574,7 +1574,7 @@
 #list_surround #more9919::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more9919::after {content:"Ao no Exorcist" "\A " "Blue Exorcist" "\A " "青の祓魔師" "\A " "Ao no Futsumashi" "\A " "Action, Supernatural" "\A " "Mythology, School, Shounen" "\A " "A-1 Pictures" "\A " "TV · 25 episodes · 2011 · spring" "\A " "7.47 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more9919::after {content:"Ao no Exorcist" "\A " "Blue Exorcist" "\A " "青の祓魔師" "\A " "Ao no Futsumashi" "\A " "Action, Supernatural" "\A " "Mythology, School, Shounen" "\A " "A-1 Pictures" "\A " "TV · 25 episodes · 2011 · spring" "\A " "7.46 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 10030 */
@@ -1926,7 +1926,7 @@
 #list_surround #more12967::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more12967::after {content:"Arcana Famiglia" "\A " "La storia della Arcana Famiglia" "\A " "アルカナ・ファミリア －La storia della Arcana Famiglia－" "\A " "Arcana Famiglia: La Storia Della Arcana Famiglia" "\A " "Action, Fantasy" "\A " "Reverse Harem" "\A " "J.C.Staff" "\A " "TV · 12 episodes · 2012 · summer" "\A " "6.27 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more12967::after {content:"Arcana Famiglia" "\A " "La storia della Arcana Famiglia" "\A " "アルカナ・ファミリア －La storia della Arcana Famiglia－" "\A " "Arcana Famiglia: La Storia Della Arcana Famiglia" "\A " "Action, Fantasy" "\A " "Reverse Harem" "\A " "J.C.Staff" "\A " "TV · 12 episodes · 2012 · summer" "\A " "6.26 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 13601 */
@@ -2326,7 +2326,7 @@
 #list_surround #more18679::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more18679::after {content:"Kill la Kill" "\A " "Kill la Kill" "\A " "キルラキル" "\A " "KLK, Dressed to Kill" "\A " "Action, Comedy, Fantasy, Ecchi" "\A " "School, Urban Fantasy" "\A " "Trigger" "\A " "TV · 24 episodes · 2013 · fall" "\A " "8.03 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more18679::after {content:"Kill la Kill" "\A " "Kill la Kill" "\A " "キルラキル" "\A " "KLK, Dressed to Kill" "\A " "Action, Comedy, Fantasy, Ecchi" "\A " "School, Urban Fantasy" "\A " "Trigger" "\A " "TV · 24 episodes · 2013 · fall" "\A " "8.02 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 18897 */
@@ -2534,7 +2534,7 @@
 #list_surround #more22199::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more22199::after {content:"Akame ga Kill!" "\A " "Akame ga Kill!" "\A " "アカメが斬る！" "\A " "Akame ga Kiru!" "\A " "Action, Fantasy" "\A " "Gore, Shounen" "\A " "White Fox" "\A " "TV · 24 episodes · 2014 · summer" "\A " "7.48 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more22199::after {content:"Akame ga Kill!" "\A " "Akame ga Kill!" "\A " "アカメが斬る！" "\A " "Akame ga Kiru!, AgK" "\A " "Action, Fantasy" "\A " "Gore, Shounen" "\A " "White Fox" "\A " "TV · 24 episodes · 2014 · summer" "\A " "7.49 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 22297 */
@@ -3238,7 +3238,7 @@
 #list_surround #more31240::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more31240::after {content:"Re:Zero kara Hajimeru Isekai Seikatsu" "\A " "Re:ZERO -Starting Life in Another World-" "\A " "Re:ゼロから始める異世界生活" "\A " "Re: Life in a different world from zero, ReZero" "\A " "Drama, Fantasy, Suspense" "\A " "Isekai, Psychological, Time Travel" "\A " "White Fox" "\A " "TV · 25 episodes · 2016 · spring" "\A " "8.25 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more31240::after {content:"Re:Zero kara Hajimeru Isekai Seikatsu" "\A " "Re:ZERO -Starting Life in Another World-" "\A " "Re:ゼロから始める異世界生活" "\A " "Re: Life in a different world from zero, ReZero" "\A " "Drama, Fantasy, Suspense" "\A " "Isekai, Psychological, Time Travel" "\A " "White Fox" "\A " "TV · 25 episodes · 2016 · spring" "\A " "8.26 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 31478 */
@@ -3286,7 +3286,7 @@
 #list_surround #more31704::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more31704::after {content:"One Punch Man: Road to Hero" "\A " "One Punch Man: Road to Hero" "\A " "ワンパンマン OVA「ロード・トゥ・ヒーロー」" "\A " "One Punch Man OVA, One Punch-Man OVA, One-Punch Man OVA" "\A " "Action, Comedy" "\A " "Parody, Super Power, Seinen" "\A " "Madhouse" "\A " "OVA · 1 episodes" "\A " "7.70 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more31704::after {content:"One Punch Man: Road to Hero" "\A " "One Punch Man: Road to Hero" "\A " "ワンパンマン OVA「ロード・トゥ・ヒーロー」" "\A " "One Punch Man OVA, One Punch-Man OVA, One-Punch Man OVA" "\A " "Action, Comedy" "\A " "Parody, Super Power, Seinen" "\A " "Madhouse" "\A " "OVA · 1 episodes" "\A " "7.69 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 31757 */
@@ -3462,7 +3462,7 @@
 #list_surround #more32937::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more32937::after {content:"Kono Subarashii Sekai ni Shukufuku wo! 2" "\A " "KonoSuba: God's Blessing on This Wonderful World! 2" "\A " "この素晴らしい世界に祝福を！ 2" "\A " "Give Blessings to This Wonderful World! 2" "\A " "Adventure, Comedy, Fantasy" "\A " "Isekai, Parody" "\A " "Studio Deen" "\A " "TV · 10 episodes · 2017 · winter" "\A " "8.24 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more32937::after {content:"Kono Subarashii Sekai ni Shukufuku wo! 2" "\A " "KonoSuba: God's Blessing on This Wonderful World! 2" "\A " "この素晴らしい世界に祝福を！ 2" "\A " "KonoSuba 2, Give Blessings to This Wonderful World! 2" "\A " "Adventure, Comedy, Fantasy" "\A " "Isekai, Parody" "\A " "Studio Deen" "\A " "TV · 10 episodes · 2017 · winter" "\A " "8.23 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 33049 */
@@ -3478,7 +3478,7 @@
 #list_surround #more33049::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more33049::after {content:"Fate/stay night Movie: Heaven's Feel - II. Lost Butterfly" "\A " "Fate/stay night: Heaven's Feel - II. Lost Butterfly" "\A " "劇場版「Fate/stay night [Heaven's Feel] II.lost butterfly」" "\A " "Fate/stay night Movie: Heaven's Feel 2" "\A " "Action, Fantasy" "\A " "Urban Fantasy" "\A " "ufotable" "\A " "Movie · 1 episodes" "\A " "8.46 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more33049::after {content:"Fate/stay night Movie: Heaven's Feel - II. Lost Butterfly" "\A " "Fate/stay night: Heaven's Feel - II. Lost Butterfly" "\A " "劇場版「Fate/stay night [Heaven's Feel] II.lost butterfly」" "\A " "Fate/stay night Movie: Heaven's Feel 2" "\A " "Action, Fantasy" "\A " "Urban Fantasy" "\A " "ufotable" "\A " "Movie · 1 episodes" "\A " "8.45 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 33050 */
@@ -3526,7 +3526,7 @@
 #list_surround #more33352::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more33352::after {content:"Violet Evergarden" "\A " "Violet Evergarden" "\A " "ヴァイオレット・エヴァーガーデン" "\A " "—" "\A " "Drama" "\A " "—" "\A " "Kyoto Animation" "\A " "TV · 13 episodes · 2018 · winter" "\A " "8.69 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more33352::after {content:"Violet Evergarden" "\A " "Violet Evergarden" "\A " "ヴァイオレット・エヴァーガーデン" "\A " "—" "\A " "Drama" "\A " "—" "\A " "Kyoto Animation" "\A " "TV · 13 episodes · 2018 · winter" "\A " "8.70 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 33506 */
@@ -3558,7 +3558,7 @@
 #list_surround #more33926::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more33926::after {content:"Quanzhi Gaoshou" "\A " "The King's Avatar" "\A " "全职高手" "\A " "Quan Zhi Gao Shou, Full-Time Expert, Expert of All Classes, マスターオブスキル" "\A " "Action" "\A " "Video Game" "\A " "B.CMAY PICTURES" "\A " "ONA · 12 episodes" "\A " "7.85 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more33926::after {content:"Quanzhi Gaoshou" "\A " "The King's Avatar" "\A " "全职高手" "\A " "Quan Zhi Gao Shou, Full-Time Expert, Expert of All Classes, マスターオブスキル" "\A " "Action" "\A " "Video Game" "\A " "B.CMAY PICTURES" "\A " "ONA · 12 episodes" "\A " "7.84 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 34547 */
@@ -3606,7 +3606,7 @@
 #list_surround #more34572::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more34572::after {content:"Black Clover" "\A " "Black Clover" "\A " "ブラッククローバー" "\A " "—" "\A " "Action, Fantasy" "\A " "Shounen" "\A " "Studio Pierrot" "\A " "TV · 170 episodes · 2017 · fall" "\A " "8.14 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more34572::after {content:"Black Clover" "\A " "Black Clover" "\A " "ブラッククローバー" "\A " "—" "\A " "Action, Fantasy" "\A " "Shounen" "\A " "Studio Pierrot" "\A " "TV · 170 episodes · 2017 · fall" "\A " "8.15 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 34577 */
@@ -3798,7 +3798,7 @@
 #list_surround #more35737::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more35737::after {content:"Pluto" "\A " "Pluto" "\A " "プルートウ" "\A " "—" "\A " "Action, Mystery, Sci-Fi, Suspense" "\A " "Detective, Psychological, Seinen" "\A " "Studio M2" "\A " "ONA · 8 episodes" "\A " "8.44 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more35737::after {content:"Pluto" "\A " "Pluto" "\A " "プルートウ" "\A " "—" "\A " "Action, Mystery, Sci-Fi, Suspense" "\A " "Detective, Psychological, Seinen" "\A " "Studio M2" "\A " "ONA · 8 episodes" "\A " "8.43 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 35790 */
@@ -4326,7 +4326,7 @@
 #list_surround #more38668::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more38668::after {content:"Dorohedoro" "\A " "Dorohedoro" "\A " "ドロヘドロ" "\A " "—" "\A " "Action, Comedy, Fantasy, Horror" "\A " "Gore, Seinen" "\A " "MAPPA" "\A " "TV · 12 episodes · 2020 · winter" "\A " "8.05 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more38668::after {content:"Dorohedoro" "\A " "Dorohedoro" "\A " "ドロヘドロ" "\A " "—" "\A " "Action, Comedy, Fantasy, Horror" "\A " "Adult Cast, Gore, Seinen" "\A " "MAPPA" "\A " "TV · 12 episodes · 2020 · winter" "\A " "8.05 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 38671 */
@@ -4486,7 +4486,7 @@
 #list_surround #more39570::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more39570::after {content:"High Score Girl II" "\A " "Hi Score Girl II" "\A " "ハイスコアガール II" "\A " "High Score Girl 2" "\A " "Comedy, Romance" "\A " "Love Polygon, School, Video Game, Seinen" "\A " "J.C.Staff, ZG-R" "\A " "TV · 9 episodes · 2019 · fall" "\A " "7.94 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more39570::after {content:"High Score Girl II" "\A " "Hi Score Girl II" "\A " "ハイスコアガール II" "\A " "High Score Girl 2" "\A " "Comedy, Romance" "\A " "Love Polygon, School, Video Game, Seinen" "\A " "J.C.Staff" "\A " "TV · 9 episodes · 2019 · fall" "\A " "7.94 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 39576 */
@@ -5078,7 +5078,7 @@
 #list_surround #more42897::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more42897::after {content:"Horimiya" "\A " "Horimiya" "\A " "ホリミヤ" "\A " "Hori-san and Miyamura-kun" "\A " "Romance" "\A " "School, Shounen" "\A " "CloverWorks" "\A " "TV · 13 episodes · 2021 · winter" "\A " "8.18 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more42897::after {content:"Horimiya" "\A " "Horimiya" "\A " "ホリミヤ" "\A " "Hori-san and Miyamura-kun" "\A " "Romance" "\A " "School, Shounen" "\A " "CloverWorks" "\A " "TV · 13 episodes · 2021 · winter" "\A " "8.17 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 42938 */
@@ -5094,7 +5094,7 @@
 #list_surround #more42938::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more42938::after {content:"Fruits Basket: The Final" "\A " "Fruits Basket: The Final Season" "\A " "フルーツバスケット The Final" "\A " "Fruits Basket 3rd Season, Fruits Basket (2019) 3rd Season, Furuba" "\A " "Drama, Romance, Supernatural" "\A " "Shoujo" "\A " "TMS Entertainment" "\A " "TV · 13 episodes · 2021 · spring" "\A " "8.93 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more42938::after {content:"Fruits Basket: The Final" "\A " "Fruits Basket: The Final Season" "\A " "フルーツバスケット The Final" "\A " "Fruits Basket 3rd Season, Fruits Basket (2019) 3rd Season, Furuba" "\A " "Drama, Romance, Supernatural" "\A " "Shoujo" "\A " "TMS Entertainment" "\A " "TV · 13 episodes · 2021 · spring" "\A " "8.92 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 42963 */
@@ -5142,7 +5142,7 @@
 #list_surround #more43608::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more43608::after {content:"Kaguya-sama wa Kokurasetai: Ultra Romantic" "\A " "Kaguya-sama: Love is War -Ultra Romantic-" "\A " "かぐや様は告らせたい-ウルトラロマンティック-" "\A " "Kaguya-sama wa Kokurasetai: Tensai-tachi no Renai Zunousen 3rd Season, Kaguya-sama: Love is War Season 3rd Season" "\A " "Comedy, Romance" "\A " "School, Seinen" "\A " "A-1 Pictures" "\A " "TV · 13 episodes · 2022 · spring" "\A " "8.95 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more43608::after {content:"Kaguya-sama wa Kokurasetai: Ultra Romantic" "\A " "Kaguya-sama: Love is War -Ultra Romantic-" "\A " "かぐや様は告らせたい-ウルトラロマンティック-" "\A " "Kaguya-sama wa Kokurasetai: Tensai-tachi no Renai Zunousen 3rd Season, Kaguya-sama: Love is War Season 3rd Season" "\A " "Comedy, Romance" "\A " "School, Seinen" "\A " "A-1 Pictures" "\A " "TV · 13 episodes · 2022 · spring" "\A " "8.94 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 44276 */
@@ -5254,7 +5254,7 @@
 #list_surround #more45576::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more45576::after {content:"Mushoku Tensei: Isekai Ittara Honki Dasu Part 2" "\A " "Mushoku Tensei: Jobless Reincarnation Part 2" "\A " "無職転生 ～異世界行ったら本気だす～ 第2クール" "\A " "Jobless Reincarnation Season 1 Part 2" "\A " "Adventure, Drama, Fantasy, Ecchi" "\A " "Isekai, Reincarnation" "\A " "Studio Bind" "\A " "TV · 12 episodes · 2021 · fall" "\A " "8.59 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more45576::after {content:"Mushoku Tensei: Isekai Ittara Honki Dasu Part 2" "\A " "Mushoku Tensei: Jobless Reincarnation Part 2" "\A " "無職転生 ～異世界行ったら本気だす～ 第2クール" "\A " "Jobless Reincarnation Season 1 Part 2" "\A " "Adventure, Drama, Fantasy, Ecchi" "\A " "Isekai, Reincarnation" "\A " "Studio Bind" "\A " "TV · 12 episodes · 2021 · fall" "\A " "8.58 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 46569 */
@@ -5430,7 +5430,7 @@
 #list_surround #more48736::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more48736::after {content:"Sono Bisque Doll wa Koi wo Suru" "\A " "My Dress-Up Darling" "\A " "その着せ替え人形は恋をする" "\A " "Sono Kisekae Ningyou wa Koi wo Suru, KiseKoi" "\A " "Romance" "\A " "Otaku Culture, School, Seinen" "\A " "CloverWorks" "\A " "TV · 12 episodes · 2022 · winter" "\A " "8.12 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more48736::after {content:"Sono Bisque Doll wa Koi wo Suru" "\A " "My Dress-Up Darling" "\A " "その着せ替え人形は恋をする" "\A " "Sono Kisekae Ningyou wa Koi wo Suru, KiseKoi" "\A " "Romance" "\A " "Otaku Culture, School, Seinen" "\A " "CloverWorks" "\A " "TV · 12 episodes · 2022 · winter" "\A " "8.11 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 48895 */
@@ -5782,7 +5782,7 @@
 #list_surround #more51009::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more51009::after {content:"Jujutsu Kaisen 2nd Season" "\A " "Jujutsu Kaisen Season 2" "\A " "呪術廻戦 懐玉・玉折／渋谷事変" "\A " "Jujutsu Kaisen: Kaigyoku Gyokusetsu, Jujutsu Kaisen: Shibuya Jihen, Jujutsu Kaisen: Hidden Inventory Arc, Jujutsu Kaisen: Shibuya Incident Arc" "\A " "Action, Supernatural" "\A " "Gore, School, Shounen" "\A " "MAPPA" "\A " "TV · 23 episodes · 2023 · summer" "\A " "8.69 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more51009::after {content:"Jujutsu Kaisen 2nd Season" "\A " "Jujutsu Kaisen Season 2" "\A " "呪術廻戦 懐玉・玉折／渋谷事変" "\A " "Jujutsu Kaisen: Kaigyoku Gyokusetsu, Jujutsu Kaisen: Shibuya Jihen, Jujutsu Kaisen: Hidden Inventory Arc, Jujutsu Kaisen: Shibuya Incident Arc" "\A " "Action, Supernatural" "\A " "Gore, School, Shounen" "\A " "MAPPA" "\A " "TV · 23 episodes · 2023 · summer" "\A " "8.68 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 51019 */
@@ -5798,7 +5798,7 @@
 #list_surround #more51019::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more51019::after {content:"Kimetsu no Yaiba: Katanakaji no Sato-hen" "\A " "Demon Slayer: Kimetsu no Yaiba Swordsmith Village Arc" "\A " "鬼滅の刃 刀鍛冶の里編" "\A " "—" "\A " "Action, Supernatural" "\A " "Historical, Shounen" "\A " "ufotable" "\A " "TV · 11 episodes · 2023 · spring" "\A " "8.14 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more51019::after {content:"Kimetsu no Yaiba: Katanakaji no Sato-hen" "\A " "Demon Slayer: Kimetsu no Yaiba Swordsmith Village Arc" "\A " "鬼滅の刃 刀鍛冶の里編" "\A " "—" "\A " "Action, Supernatural" "\A " "Historical, Shounen" "\A " "ufotable" "\A " "TV · 11 episodes · 2023 · spring" "\A " "8.13 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 51096 */
@@ -5814,7 +5814,7 @@
 #list_surround #more51096::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more51096::after {content:"Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 2nd Season" "\A " "Classroom of the Elite II" "\A " "ようこそ実力至上主義の教室へ 2nd Season" "\A " "Classroom of the Elite 2nd Season, You-jitsu 2nd Season, You-zitsu 2nd Season" "\A " "Drama, Suspense" "\A " "Psychological, School" "\A " "Lerche" "\A " "TV · 13 episodes · 2022 · summer" "\A " "8.03 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more51096::after {content:"Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 2nd Season" "\A " "Classroom of the Elite II" "\A " "ようこそ実力至上主義の教室へ 2nd Season" "\A " "Classroom of the Elite 2nd Season, You-jitsu 2nd Season, You-zitsu 2nd Season" "\A " "Drama, Suspense" "\A " "Psychological, School" "\A " "Lerche" "\A " "TV · 13 episodes · 2022 · summer" "\A " "8.02 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 51128 */
@@ -5862,7 +5862,7 @@
 #list_surround #more51180::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more51180::after {content:"Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 3rd Season" "\A " "Classroom of the Elite III" "\A " "ようこそ実力至上主義の教室へ 3rd Season" "\A " "Welcome to the Classroom of the Elite, You-jitsu 3rd Season, You-zitsu 3rd Season" "\A " "Drama, Suspense" "\A " "Psychological, School" "\A " "Lerche" "\A " "TV · 13 episodes · 2024 · winter" "\A " "7.91 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more51180::after {content:"Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 3rd Season" "\A " "Classroom of the Elite III" "\A " "ようこそ実力至上主義の教室へ 3rd Season" "\A " "Welcome to the Classroom of the Elite, You-jitsu 3rd Season, You-zitsu 3rd Season" "\A " "Drama, Suspense" "\A " "Psychological, School" "\A " "Lerche" "\A " "TV · 13 episodes · 2024 · winter" "\A " "7.90 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 51297 */
@@ -5926,7 +5926,7 @@
 #list_surround #more51553::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more51553::after {content:"Tongari Boushi no Atelier" "\A " "Witch Hat Atelier" "\A " "とんがり帽子のアトリエ" "\A " "Atelier of Witch Hat" "\A " "Fantasy" "\A " "Seinen" "\A " "BUG FILMS" "\A " "TV · 13 episodes · 2026 · spring" "\A " "8.47 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more51553::after {content:"Tongari Boushi no Atelier" "\A " "Witch Hat Atelier" "\A " "とんがり帽子のアトリエ" "\A " "Atelier of Witch Hat" "\A " "Fantasy" "\A " "Seinen" "\A " "BUG FILMS" "\A " "TV · 13 episodes · 2026 · spring" "\A " "8.46 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 51648 */
@@ -6134,7 +6134,7 @@
 #list_surround #more52578::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more52578::after {content:"Boku no Kokoro no Yabai Yatsu" "\A " "The Dangers in My Heart" "\A " "僕の心のヤバイやつ" "\A " "Bokuyaba" "\A " "Comedy, Romance" "\A " "School, Shounen" "\A " "Shin-Ei Animation" "\A " "TV · 12 episodes · 2023 · spring" "\A " "8.19 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more52578::after {content:"Boku no Kokoro no Yabai Yatsu" "\A " "The Dangers in My Heart" "\A " "僕の心のヤバイやつ" "\A " "Bokuyaba" "\A " "Comedy, Romance" "\A " "School, Shounen" "\A " "Shin-Ei Animation" "\A " "TV · 12 episodes · 2023 · spring" "\A " "8.18 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 52588 */
@@ -6246,7 +6246,7 @@
 #list_surround #more53050::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more53050::after {content:"Kanojo, Okarishimasu 3rd Season" "\A " "Rent-a-Girlfriend Season 3" "\A " "彼女、お借りします" "\A " "Kanokari" "\A " "Comedy, Romance" "\A " "Adult Cast, Harem, Shounen" "\A " "TMS Entertainment" "\A " "TV · 12 episodes · 2023 · summer" "\A " "6.88 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more53050::after {content:"Kanojo, Okarishimasu 3rd Season" "\A " "Rent-a-Girlfriend Season 3" "\A " "彼女、お借りします" "\A " "Kanokari" "\A " "Comedy, Romance" "\A " "Adult Cast, Harem, Shounen" "\A " "TMS Entertainment" "\A " "TV · 12 episodes · 2023 · summer" "\A " "6.87 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 53065 */
@@ -6294,7 +6294,7 @@
 #list_surround #more53126::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more53126::after {content:"Yamada-kun to Lv999 no Koi wo Suru" "\A " "My Love Story with Yamada-kun at Lv999" "\A " "山田くんとLv999の恋をする" "\A " "Loving Yamada at Lv999" "\A " "Romance" "\A " "Video Game" "\A " "Madhouse" "\A " "TV · 13 episodes · 2023 · spring" "\A " "7.74 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more53126::after {content:"Yamada-kun to Lv999 no Koi wo Suru" "\A " "My Love Story with Yamada-kun at Lv999" "\A " "山田くんとLv999の恋をする" "\A " "Loving Yamada at Lv999" "\A " "Romance" "\A " "Video Game" "\A " "Madhouse" "\A " "TV · 13 episodes · 2023 · spring" "\A " "7.73 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 53129 */
@@ -6358,7 +6358,7 @@
 #list_surround #more53447::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more53447::after {content:"Tu Bian Yingxiong X" "\A " "To Be Hero X" "\A " "凸变英雄X" "\A " "—" "\A " "Action" "\A " "Super Power" "\A " "Pb Animation, LAN Studio, Paper Plane Animation Studio" "\A " "ONA · 24 episodes" "\A " "8.66 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more53447::after {content:"Tu Bian Yingxiong X" "\A " "To Be Hero X" "\A " "凸变英雄X" "\A " "—" "\A " "Action" "\A " "Super Power" "\A " "Pb Animation, LAN Studio, Paper Plane Animation Studio" "\A " "ONA · 24 episodes" "\A " "8.65 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 53770 */
@@ -6390,7 +6390,7 @@
 #list_surround #more53924::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more53924::after {content:"Jibaku Shounen Hanako-kun 2" "\A " "Toilet-Bound Hanako-kun Season 2" "\A " "地縛少年花子くん2" "\A " "—" "\A " "Supernatural" "\A " "School, Shounen" "\A " "Lerche" "\A " "TV · 12 episodes · 2025 · winter" "\A " "7.95 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more53924::after {content:"Jibaku Shounen Hanako-kun 2" "\A " "Toilet-Bound Hanako-kun Season 2" "\A " "地縛少年花子くん2" "\A " "—" "\A " "Supernatural" "\A " "School, Shounen" "\A " "Lerche" "\A " "TV · 12 episodes · 2025 · winter" "\A " "7.96 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 53998 */
@@ -6406,7 +6406,7 @@
 #list_surround #more53998::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more53998::after {content:"Bleach: Sennen Kessen-hen - Ketsubetsu-tan" "\A " "Bleach: Thousand-Year Blood War - The Separation" "\A " "BLEACH 千年血戦篇-訣別譚-" "\A " "Bleach: Thousand-Year Blood War Arc Part 2" "\A " "Action, Adventure, Supernatural" "\A " "Shounen" "\A " "Studio Pierrot" "\A " "TV · 13 episodes · 2023 · summer" "\A " "8.70 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more53998::after {content:"Bleach: Sennen Kessen-hen - Ketsubetsu-tan" "\A " "Bleach: Thousand-Year Blood War - The Separation" "\A " "BLEACH 千年血戦篇-訣別譚-" "\A " "Bleach: Thousand-Year Blood War Arc Part 2" "\A " "Action, Adventure, Supernatural" "\A " "Shounen" "\A " "Studio Pierrot" "\A " "TV · 13 episodes · 2023 · summer" "\A " "8.69 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 54000 */
@@ -6454,7 +6454,7 @@
 #list_surround #more54250::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more54250::after {content:"Made in Abyss: Mezameru Shinpi" "\A " "Made in Abyss: Mezameru Shinpi" "\A " "メイドインアビス 目覚める神秘" "\A " "Made in Abyss: Awakening Mystery" "\A " "Adventure, Drama, Fantasy, Mystery, Sci-Fi" "\A " "Gore" "\A " "Kinema Citrus" "\A " "Movie · 1 episodes" "\A " "7.29 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more54250::after {content:"Made in Abyss: Mezameru Shinpi" "\A " "Made in Abyss: Awakening Mystery" "\A " "メイドインアビス 目覚める神秘" "\A " "—" "\A " "Adventure, Drama, Fantasy, Mystery, Sci-Fi" "\A " "Gore" "\A " "Kinema Citrus" "\A " "Movie · 1 episodes" "\A " "7.42 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 54492 */
@@ -6598,7 +6598,7 @@
 #list_surround #more55690::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more55690::after {content:"Boku no Kokoro no Yabai Yatsu 2nd Season" "\A " "The Dangers in My Heart Season 2" "\A " "僕の心のヤバイやつ 第2期" "\A " "Bokuyaba" "\A " "Comedy, Romance" "\A " "School, Shounen" "\A " "Shin-Ei Animation" "\A " "TV · 13 episodes · 2024 · winter" "\A " "8.67 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more55690::after {content:"Boku no Kokoro no Yabai Yatsu 2nd Season" "\A " "The Dangers in My Heart Season 2" "\A " "僕の心のヤバイやつ 第2期" "\A " "Bokuyaba" "\A " "Comedy, Romance" "\A " "School, Shounen" "\A " "Shin-Ei Animation" "\A " "TV · 13 episodes · 2024 · winter" "\A " "8.66 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 55791 */
@@ -6758,7 +6758,7 @@
 #list_surround #more56784::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more56784::after {content:"Bleach: Sennen Kessen-hen - Soukoku-tan" "\A " "Bleach: Thousand-Year Blood War - The Conflict" "\A " "BLEACH 千年血戦篇-相剋譚-" "\A " "Bleach: Thousand-Year Blood War Arc Part 3" "\A " "Action, Adventure, Supernatural" "\A " "Shounen" "\A " "Pierrot Films" "\A " "TV · 14 episodes · 2024 · fall" "\A " "8.67 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more56784::after {content:"Bleach: Sennen Kessen-hen - Soukoku-tan" "\A " "Bleach: Thousand-Year Blood War - The Conflict" "\A " "BLEACH 千年血戦篇-相剋譚-" "\A " "Bleach: Thousand-Year Blood War Arc Part 3" "\A " "Action, Adventure, Supernatural" "\A " "Shounen" "\A " "Pierrot Films" "\A " "TV · 14 episodes · 2024 · fall" "\A " "8.66 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 56876 */
@@ -6774,7 +6774,7 @@
 #list_surround #more56876::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more56876::after {content:"Otonari no Tenshi-sama ni Itsunomanika Dame Ningen ni Sareteita Ken 2" "\A " "The Angel Next Door Spoils Me Rotten 2" "\A " "お隣の天使様にいつの間にか駄目人間にされていた件 2期" "\A " "—" "\A " "Romance" "\A " "School" "\A " "Project No.9" "\A " "TV · 12 episodes · 2026 · spring" "\A " "6.98 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more56876::after {content:"Otonari no Tenshi-sama ni Itsunomanika Dame Ningen ni Sareteita Ken 2" "\A " "The Angel Next Door Spoils Me Rotten 2" "\A " "お隣の天使様にいつの間にか駄目人間にされていた件 2期" "\A " "—" "\A " "Romance" "\A " "School" "\A " "Project No.9" "\A " "TV · 12 episodes · 2026 · spring" "\A " "6.97 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 56923 */
@@ -6838,7 +6838,7 @@
 #list_surround #more57334::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more57334::after {content:"Dandadan" "\A " "Dan Da Dan" "\A " "ダンダダン" "\A " "—" "\A " "Action, Comedy, Supernatural" "\A " "Shounen" "\A " "Science SARU" "\A " "TV · 12 episodes · 2024 · fall" "\A " "8.38 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more57334::after {content:"Dandadan" "\A " "Dan Da Dan" "\A " "ダンダダン" "\A " "—" "\A " "Action, Comedy, Supernatural" "\A " "Shounen" "\A " "Science SARU" "\A " "TV · 12 episodes · 2024 · fall" "\A " "8.37 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 57433 */
@@ -6934,7 +6934,7 @@
 #list_surround #more57658::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more57658::after {content:"Jujutsu Kaisen: Shimetsu Kaiyuu - Zenpen" "\A " "Jujutsu Kaisen: The Culling Game Part 1" "\A " "呪術廻戦 「死滅回游 前編」" "\A " "Jujutsu Kaisen 3rd Season" "\A " "Action, Supernatural" "\A " "Shounen" "\A " "MAPPA" "\A " "TV · 12 episodes · 2026 · winter" "\A " "8.58 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more57658::after {content:"Jujutsu Kaisen: Shimetsu Kaiyuu - Zenpen" "\A " "Jujutsu Kaisen: The Culling Game Part 1" "\A " "呪術廻戦 「死滅回游 前編」" "\A " "Jujutsu Kaisen 3rd Season" "\A " "Action, Supernatural" "\A " "Shounen" "\A " "MAPPA" "\A " "TV · 12 episodes · 2026 · winter" "\A " "8.57 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 57779 */
@@ -6950,7 +6950,7 @@
 #list_surround #more57779::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more57779::after {content:"Dorohedoro Season 2" "\A " "Dorohedoro Season 2" "\A " "ドロヘドロ Season2" "\A " "—" "\A " "Action, Comedy, Fantasy, Horror" "\A " "Gore, Seinen" "\A " "MAPPA" "\A " "ONA · 11 episodes" "\A " "8.45 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more57779::after {content:"Dorohedoro Season 2" "\A " "Dorohedoro Season 2" "\A " "ドロヘドロ Season2" "\A " "—" "\A " "Action, Comedy, Fantasy, Horror" "\A " "Adult Cast, Gore, Seinen" "\A " "MAPPA" "\A " "ONA · 11 episodes" "\A " "8.44 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 57864 */
@@ -7094,7 +7094,7 @@
 #list_surround #more58567::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more58567::after {content:"Ore dake Level Up na Ken Season 2: Arise from the Shadow" "\A " "Solo Leveling Season 2: Arise from the Shadow" "\A " "俺だけレベルアップな件 Season 2 -Arise from the Shadow-" "\A " "Solo Leveling Second Season" "\A " "Action, Adventure, Fantasy" "\A " "Adult Cast, Urban Fantasy" "\A " "A-1 Pictures" "\A " "TV · 13 episodes · 2025 · winter" "\A " "8.49 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more58567::after {content:"Ore dake Level Up na Ken Season 2: Arise from the Shadow" "\A " "Solo Leveling Season 2: Arise from the Shadow" "\A " "俺だけレベルアップな件 Season 2 -Arise from the Shadow-" "\A " "Solo Leveling Second Season" "\A " "Action, Adventure, Fantasy" "\A " "Adult Cast, Urban Fantasy" "\A " "A-1 Pictures" "\A " "TV · 13 episodes · 2025 · winter" "\A " "8.48 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 58572 */
@@ -7158,7 +7158,7 @@
 #list_surround #more59047::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more59047::after {content:"Tamon-kun Ima Docchi!?" "\A " "Tamon's B-Side" "\A " "多聞くん今どっち!?" "\A " "Tamon's B-Side, Which Face Does Tamon Have Now?" "\A " "Comedy, Romance" "\A " "Idols (Male), Shoujo" "\A " "J.C.Staff" "\A " "TV · 13 episodes · 2026 · winter" "\A " "7.80 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more59047::after {content:"Tamon-kun Ima Docchi!?" "\A " "Tamon's B-Side" "\A " "多聞くん今どっち!?" "\A " "Tamon's B-Side, Which Face Does Tamon Have Now?" "\A " "Comedy, Romance" "\A " "Idols (Male), Shoujo" "\A " "J.C.Staff" "\A " "TV · 13 episodes · 2026 · winter" "\A " "7.79 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 59062 */
@@ -7206,7 +7206,7 @@
 #list_surround #more59145::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more59145::after {content:"Ranma ½ (2024)" "\A " "Ranma ½ (2024)" "\A " "らんま1/2" "\A " "Ranma 1/2 (2024)" "\A " "Action, Comedy, Romance, Ecchi" "\A " "Magical Sex Shift, Martial Arts, School, Shounen" "\A " "MAPPA" "\A " "TV · 12 episodes · 2024 · fall" "\A " "7.96 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more59145::after {content:"Ranma ½ (2024)" "\A " "Ranma ½ (2024)" "\A " "らんま1/2" "\A " "Ranma 1/2 (2024)" "\A " "Action, Comedy, Romance, Ecchi" "\A " "Magical Sex Shift, Martial Arts, School, Shounen" "\A " "MAPPA" "\A " "TV · 12 episodes · 2024 · fall" "\A " "7.95 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 59177 */
@@ -7254,7 +7254,7 @@
 #list_surround #more59193::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more59193::after {content:"Mushoku Tensei III: Isekai Ittara Honki Dasu" "\A " "Mushoku Tensei: Jobless Reincarnation Season 3" "\A " "無職転生 III ～異世界行ったら本気だす～" "\A " "—" "\A " "Adventure, Drama, Fantasy" "\A " "Isekai, Reincarnation, School" "\A " "Studio Bind" "\A " "TV · 14 episodes · 2026 · summer" "\A " "8.66 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more59193::after {content:"Mushoku Tensei III: Isekai Ittara Honki Dasu" "\A " "Mushoku Tensei: Jobless Reincarnation Season 3" "\A " "無職転生 III ～異世界行ったら本気だす～" "\A " "—" "\A " "Adventure, Drama, Fantasy" "\A " "Isekai, Reincarnation, School" "\A " "Studio Bind" "\A " "TV · 14 episodes · 2026 · summer" "\A " "8.65 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 59204 */
@@ -7270,7 +7270,7 @@
 #list_surround #more59204::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more59204::after {content:"Magic Knight Rayearth (2026)" "\A " "Magic Knight Rayearth (2026)" "\A " "魔法騎士レイアース" "\A " "Mahou Kishi Rayearth" "\A " "Adventure, Fantasy" "\A " "Isekai, Shoujo" "\A " "E&H Production" "\A " "TV · Ongoing / unknown episodes · 2026 · fall" "\A " "7.24 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more59204::after {content:"Magic Knight Rayearth (2026)" "\A " "Magic Knight Rayearth (2026)" "\A " "魔法騎士レイアース" "\A " "Mahou Kishi Rayearth" "\A " "Adventure, Fantasy" "\A " "Isekai, Shoujo" "\A " "E&H Production" "\A " "TV · Ongoing / unknown episodes · 2026 · fall" "\A " "7.17 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 59277 */
@@ -7414,7 +7414,7 @@
 #list_surround #more59708::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more59708::after {content:"Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 4th Season: 2-nensei-hen 1 Gakki" "\A " "Classroom of the Elite 4th Season: Second Year, First Semester" "\A " "ようこそ実力至上主義の教室へ 4th Season 2年生編1学期" "\A " "Welcome to the Classroom of the Elite, You-jitsu 4th Season, Classroom of the Elite IV: Year 2" "\A " "Drama, Suspense" "\A " "Psychological, School" "\A " "Lerche" "\A " "TV · 16 episodes · 2026 · spring" "\A " "7.82 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more59708::after {content:"Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 4th Season: 2-nensei-hen 1 Gakki" "\A " "Classroom of the Elite 4th Season: Second Year, First Semester" "\A " "ようこそ実力至上主義の教室へ 4th Season 2年生編1学期" "\A " "Welcome to the Classroom of the Elite, You-jitsu 4th Season, Classroom of the Elite IV: Year 2" "\A " "Drama, Suspense" "\A " "Psychological, School" "\A " "Lerche" "\A " "TV · 16 episodes · 2026 · spring" "\A " "7.81 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 59711 */
@@ -7462,7 +7462,7 @@
 #list_surround #more59845::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more59845::after {content:"Kaoru Hana wa Rin to Saku" "\A " "The Fragrant Flower Blooms with Dignity" "\A " "薫る花は凛と咲く" "\A " "The Fragrant Flowers Bloom with Dignity" "\A " "Drama, Romance" "\A " "School" "\A " "CloverWorks" "\A " "TV · 13 episodes · 2025 · summer" "\A " "8.46 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more59845::after {content:"Kaoru Hana wa Rin to Saku" "\A " "The Fragrant Flower Blooms with Dignity" "\A " "薫る花は凛と咲く" "\A " "The Fragrant Flowers Bloom with Dignity" "\A " "Drama, Romance" "\A " "School" "\A " "CloverWorks" "\A " "TV · 13 episodes · 2025 · summer" "\A " "8.45 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 59978 */
@@ -7478,7 +7478,7 @@
 #list_surround #more59978::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more59978::after {content:"Sousou no Frieren 2nd Season" "\A " "Frieren: Beyond Journey's End Season 2" "\A " "葬送のフリーレン 第2期" "\A " "Frieren at the Funeral Season 2" "\A " "Adventure, Drama, Fantasy" "\A " "Shounen" "\A " "Madhouse" "\A " "TV · 10 episodes · 2026 · winter" "\A " "8.84 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more59978::after {content:"Sousou no Frieren 2nd Season" "\A " "Frieren: Beyond Journey's End Season 2" "\A " "葬送のフリーレン 第2期" "\A " "Frieren at the Funeral Season 2" "\A " "Adventure, Drama, Fantasy" "\A " "Shounen" "\A " "Madhouse" "\A " "TV · 10 episodes · 2026 · winter" "\A " "8.83 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 59983 */
@@ -7494,7 +7494,7 @@
 #list_surround #more59983::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more59983::after {content:"Tsue to Tsurugi no Wistoria Season 2" "\A " "Wistoria: Wand and Sword Season 2" "\A " "杖と剣のウィストリア Season 2" "\A " "Wistoria's Wand and Sword Season 2" "\A " "Action, Fantasy" "\A " "School, Shounen" "\A " "Actas, Bandai Namco Pictures" "\A " "TV · 12 episodes · 2026 · spring" "\A " "8.17 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more59983::after {content:"Tsue to Tsurugi no Wistoria Season 2" "\A " "Wistoria: Wand and Sword Season 2" "\A " "杖と剣のウィストリア Season 2" "\A " "Wistoria's Wand and Sword Season 2" "\A " "Action, Fantasy" "\A " "School, Shounen" "\A " "Actas, Bandai Namco Pictures" "\A " "TV · 12 episodes · 2026 · spring" "\A " "8.16 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 59986 */
@@ -7654,7 +7654,7 @@
 #list_surround #more60636::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more60636::after {content:"Bleach: Sennen Kessen-hen - Kashin-tan" "\A " "Bleach: Thousand-Year Blood War - The Calamity" "\A " "BLEACH 千年血戦篇-禍進譚-" "\A " "Bleach: Thousand-Year Blood War Arc Part 4" "\A " "Action, Adventure, Supernatural" "\A " "Shounen" "\A " "Pierrot Films" "\A " "TV · 10 episodes · 2026 · summer" "\A " "8.90 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more60636::after {content:"Bleach: Sennen Kessen-hen - Kashin-tan" "\A " "Bleach: Thousand-Year Blood War - The Calamity" "\A " "BLEACH 千年血戦篇-禍進譚-" "\A " "Bleach: Thousand-Year Blood War Arc Part 4" "\A " "Action, Adventure, Supernatural" "\A " "Shounen" "\A " "Pierrot Films" "\A " "TV · 10 episodes · 2026 · summer" "\A " "8.78 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 60852 */
@@ -7686,7 +7686,7 @@
 #list_surround #more61048::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more61048::after {content:"Neko to Ryuu" "\A " "The Cat and the Dragon" "\A " "猫と竜" "\A " "—" "\A " "Fantasy" "\A " "—" "\A " "OLM" "\A " "TV · 12 episodes · 2026 · summer" "\A " "7.82 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more61048::after {content:"Neko to Ryuu" "\A " "The Cat and the Dragon" "\A " "猫と竜" "\A " "—" "\A " "Fantasy" "\A " "—" "\A " "OLM" "\A " "TV · 12 episodes · 2026 · summer" "\A " "7.81 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 61169 */
@@ -7718,7 +7718,7 @@
 #list_surround #more61316::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more61316::after {content:"Re:Zero kara Hajimeru Isekai Seikatsu 4th Season" "\A " "Re:ZERO -Starting Life in Another World- Season 4" "\A " "Re:ゼロから始める異世界生活 4th season" "\A " "Re: Life in a different world from zero, ReZero" "\A " "Drama, Fantasy, Suspense" "\A " "Isekai, Psychological, Time Travel" "\A " "White Fox" "\A " "TV · 19 episodes · 2026 · spring" "\A " "9.07 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more61316::after {content:"Re:Zero kara Hajimeru Isekai Seikatsu 4th Season" "\A " "Re:ZERO -Starting Life in Another World- Season 4" "\A " "Re:ゼロから始める異世界生活 4th season" "\A " "Re: Life in a different world from zero, ReZero" "\A " "Drama, Fantasy, Suspense" "\A " "Isekai, Psychological, Time Travel" "\A " "White Fox" "\A " "TV · 19 episodes · 2026 · spring" "\A " "9.05 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 61323 */
@@ -7734,7 +7734,7 @@
 #list_surround #more61323::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more61323::after {content:"Ao no Hako Season 2" "\A " "Blue Box Season 2" "\A " "アオのハコ Season2" "\A " "—" "\A " "Romance, Sports" "\A " "Love Polygon, School, Team Sports, Shounen" "\A " "Electric Circus" "\A " "TV · 12 episodes · 2026 · fall" "\A " "8.15 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more61323::after {content:"Ao no Hako Season 2" "\A " "Blue Box Season 2" "\A " "アオのハコ Season2" "\A " "—" "\A " "Romance, Sports" "\A " "Love Polygon, School, Team Sports, Shounen" "\A " "Electric Circus" "\A " "TV · 12 episodes · 2026 · fall" "\A " "8.16 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 61339 */
@@ -7766,7 +7766,7 @@
 #list_surround #more61831::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more61831::after {content:"Saikyou no Ousama, Nidome no Jinsei wa Nani wo Suru? Season 2" "\A " "The Beginning After the End Season 2" "\A " "最強の王様、二度目の人生は何をする? Season2" "\A " "TBATE" "\A " "Fantasy" "\A " "Isekai, Reincarnation" "\A " "Studio A-CAT" "\A " "TV · 12 episodes · 2026 · spring" "\A " "6.54 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more61831::after {content:"Saikyou no Ousama, Nidome no Jinsei wa Nani wo Suru? Season 2" "\A " "The Beginning After the End Season 2" "\A " "最強の王様、二度目の人生は何をする? Season2" "\A " "TBATE" "\A " "Fantasy" "\A " "Isekai, Reincarnation" "\A " "Studio A-CAT" "\A " "TV · 12 episodes · 2026 · spring" "\A " "6.55 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 61930 */
@@ -7798,7 +7798,7 @@
 #list_surround #more61967::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more61967::after {content:"Black Clover 2nd Season" "\A " "Black Clover Season 2" "\A " "ブラッククローバー 2nd season" "\A " "—" "\A " "Action, Fantasy" "\A " "Shounen" "\A " "Studio Pierrot" "\A " "TV · Ongoing / unknown episodes · 2026 · fall" "\A " "8.81 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more61967::after {content:"Black Clover 2nd Season" "\A " "Black Clover Season 2" "\A " "ブラッククローバー 2nd season" "\A " "—" "\A " "Action, Fantasy" "\A " "Shounen" "\A " "Studio Pierrot" "\A " "TV · Ongoing / unknown episodes · 2026 · fall" "\A " "8.89 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 61987 */
@@ -7814,7 +7814,7 @@
 #list_surround #more61987::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more61987::after {content:"Kusuriya no Hitorigoto 3rd Season" "\A " "The Apothecary Diaries Season 3" "\A " "薬屋のひとりごと 第3期" "\A " "The Pharmacist's Monologue, Drugstore Soliloquy" "\A " "Drama, Mystery" "\A " "Historical, Medical" "\A " "OLM" "\A " "TV · 12 episodes · 2026 · fall" "\A " "8.65 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more61987::after {content:"Kusuriya no Hitorigoto 3rd Season" "\A " "The Apothecary Diaries Season 3" "\A " "薬屋のひとりごと 第3期" "\A " "The Pharmacist's Monologue, Drugstore Soliloquy" "\A " "Drama, Mystery" "\A " "Historical, Medical" "\A " "OLM" "\A " "TV · 12 episodes · 2026 · fall" "\A " "8.60 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 61999 */
@@ -7830,7 +7830,7 @@
 #list_surround #more61999::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more61999::after {content:"Shuiro no Kamen" "\A " "The Vermilion Mask" "\A " "朱色の仮面" "\A " "—" "\A " "Action, Fantasy" "\A " "Seinen" "\A " "100studio" "\A " "TV · Ongoing / unknown episodes · 2026 · fall" "\A " "7.00 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more61999::after {content:"Shuiro no Kamen" "\A " "The Vermilion Mask" "\A " "朱色の仮面" "\A " "—" "\A " "Action, Fantasy" "\A " "Seinen" "\A " "100studio" "\A " "TV · Ongoing / unknown episodes · 2026 · fall" "\A " "6.86 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 62001 */
@@ -7862,7 +7862,7 @@
 #list_surround #more62076::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more62076::after {content:"Super no Ura de Yani Suu Futari" "\A " "Smoking Behind the Supermarket with You" "\A " "スーパーの裏でヤニ吸うふたり" "\A " "Behind the Supermarket, Smoking with You., Super no Ura de Yani Suu Hanashi, A Story About Smoking at the Back of the Supermarket" "\A " "Romance" "\A " "Adult Cast, Love Status Quo, Seinen" "\A " "Asahi Production" "\A " "TV · 12 episodes · 2026 · summer" "\A " "8.19 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more62076::after {content:"Super no Ura de Yani Suu Futari" "\A " "Smoking Behind the Supermarket with You" "\A " "スーパーの裏でヤニ吸うふたり" "\A " "Behind the Supermarket, Smoking with You., Super no Ura de Yani Suu Hanashi, A Story About Smoking at the Back of the Supermarket" "\A " "Romance" "\A " "Adult Cast, Love Status Quo, Seinen" "\A " "Asahi Production" "\A " "TV · 12 episodes · 2026 · summer" "\A " "8.17 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 62331 */
@@ -7878,7 +7878,7 @@
 #list_surround #more62331::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more62331::after {content:"Liar Game" "\A " "Liar Game" "\A " "LIAR GAME" "\A " "—" "\A " "Drama, Suspense" "\A " "High Stakes Game, Psychological, Strategy Game, Seinen" "\A " "Madhouse" "\A " "TV · 26 episodes · 2026 · spring" "\A " "6.88 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more62331::after {content:"Liar Game" "\A " "Liar Game" "\A " "LIAR GAME" "\A " "—" "\A " "Drama, Suspense" "\A " "High Stakes Game, Psychological, Strategy Game, Seinen" "\A " "Madhouse" "\A " "TV · 26 episodes · 2026 · spring" "\A " "6.90 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 62601 */
@@ -7886,7 +7886,7 @@
 #list_surround #more62601 {box-sizing:border-box!important;position:relative;width:100%!important;min-height:308px;
  margin:4px 0 14px!important;padding:20px!important;border:1px solid rgba(205,45,60,.48)!important;
  border-radius:4px;background-color:rgba(13,11,15,.97)!important;
- background-image:url("https://cdn.myanimelist.net/images/anime/1927/154309l.jpg"),linear-gradient(#a92334,#a92334)!important;
+ background-image:url("https://cdn.myanimelist.net/images/anime/1184/160914l.jpg"),linear-gradient(#a92334,#a92334)!important;
  background-size:163px 237px,165px 239px!important;background-position:21px 21px,20px 20px!important;
  background-repeat:no-repeat!important;color:#e4dddf!important;font:400 0/0 'Barlow Semi Condensed',sans-serif!important;
  text-transform:none!important;text-align:left!important;overflow:hidden;box-shadow:0 9px 24px rgba(0,0,0,.3);}
@@ -7894,7 +7894,7 @@
 #list_surround #more62601::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more62601::after {content:"Marriagetoxin" "\A " "Marriagetoxin" "\A " "マリッジトキシン" "\A " "Marriage Toxin" "\A " "Action, Comedy" "\A " "Adult Cast, Shounen" "\A " "Bones Film" "\A " "TV · 13 episodes · 2026 · spring" "\A " "7.56 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more62601::after {content:"Marriagetoxin" "\A " "Marriagetoxin" "\A " "マリッジトキシン" "\A " "Marriage Toxin" "\A " "Action, Comedy" "\A " "Adult Cast, Shounen" "\A " "Bones Film" "\A " "TV · 13 episodes · 2026 · spring" "\A " "7.55 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 62811 */
@@ -7910,7 +7910,7 @@
 #list_surround #more62811::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more62811::after {content:"Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo 3rd Season" "\A " "The 100 Girlfriends Who Really, Really, Really, Really, Really Love You Season 3" "\A " "君のことが大大大大大好きな100人の彼女 3期" "\A " "Hyakkano 3rd Season" "\A " "Comedy, Romance" "\A " "Harem, Parody, School, Seinen" "\A " "Bibury Animation Studios" "\A " "TV · 12 episodes · 2026 · summer" "\A " "8.04 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more62811::after {content:"Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo 3rd Season" "\A " "The 100 Girlfriends Who Really, Really, Really, Really, Really Love You Season 3" "\A " "君のことが大大大大大好きな100人の彼女 3期" "\A " "Hyakkano 3rd Season" "\A " "Comedy, Romance" "\A " "Harem, Parody, School, Seinen" "\A " "Bibury Animation Studios" "\A " "TV · 12 episodes · 2026 · summer" "\A " "8.03 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 62856 */
@@ -7926,7 +7926,7 @@
 #list_surround #more62856::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more62856::after {content:"Nijusseiki Denki Mokuroku: Eureka Evrika" "\A " "Sparks of Tomorrow" "\A " "二十世紀電氣目録-ユーレカ・エヴリカ-" "\A " "20th Century Electricity Catalog" "\A " "Drama" "\A " "Historical" "\A " "Kyoto Animation" "\A " "TV · 13 episodes · 2026 · summer" "\A " "7.44 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more62856::after {content:"Nijusseiki Denki Mokuroku: Eureka Evrika" "\A " "Sparks of Tomorrow" "\A " "二十世紀電氣目録-ユーレカ・エヴリカ-" "\A " "20th Century Electricity Catalog" "\A " "Drama" "\A " "Historical" "\A " "Kyoto Animation" "\A " "TV · 13 episodes · 2026 · summer" "\A " "7.43 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 63375 */
@@ -7974,7 +7974,7 @@
 #list_surround #more63832::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more63832::after {content:"Seihantai na Kimi to Boku 2nd Season" "\A " "You and I Are Polar Opposites Season 2" "\A " "正反対な君と僕 第2期" "\A " "—" "\A " "Comedy, Romance" "\A " "School, Shounen" "\A " "Lapin Track" "\A " "TV · 13 episodes · 2026 · summer" "\A " "8.52 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more63832::after {content:"Seihantai na Kimi to Boku 2nd Season" "\A " "You and I Are Polar Opposites Season 2" "\A " "正反対な君と僕 第2期" "\A " "—" "\A " "Comedy, Romance" "\A " "School, Shounen" "\A " "Lapin Track" "\A " "TV · 13 episodes · 2026 · summer" "\A " "8.51 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* anime 64534 */
@@ -7990,7 +7990,7 @@
 #list_surround #more64534::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "STUDIO" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more64534::after {content:"Koori no Jouheki 2nd Season" "\A " "The Ramparts of Ice Season 2" "\A " "氷の城壁 第2期" "\A " "—" "\A " "Drama, Romance" "\A " "School" "\A " "Studio KAI" "\A " "TV · Ongoing / unknown episodes · 2026 · fall" "\A " "8.35 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more64534::after {content:"Koori no Jouheki 2nd Season" "\A " "The Ramparts of Ice Season 2" "\A " "氷の城壁 第2期" "\A " "—" "\A " "Drama, Romance" "\A " "School" "\A " "Studio KAI" "\A " "TV · 13 episodes · 2026 · fall" "\A " "8.35 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* manga 2 */
@@ -8374,7 +8374,7 @@
 #list_surround #more3009::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "AUTHOR" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more3009::after {content:"JoJo no Kimyou na Bouken Part 6: Stone Ocean" "\A " "JoJo's Bizarre Adventure Part 6: Stone Ocean" "\A " "ジョジョの奇妙な冒険 ストーンオーシャン" "\A " "—" "\A " "Action, Adventure" "\A " "Shounen" "\A " "Araki, Hirohiko" "\A " "Manga · 158 chapters · 17 volumes" "\A " "8.24 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more3009::after {content:"JoJo no Kimyou na Bouken Part 6: Stone Ocean" "\A " "JoJo's Bizarre Adventure Part 6: Stone Ocean" "\A " "ジョジョの奇妙な冒険 ストーンオーシャン" "\A " "—" "\A " "Action, Adventure" "\A " "Shounen" "\A " "Araki, Hirohiko" "\A " "Manga · 158 chapters · 17 volumes" "\A " "8.25 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* manga 8446 */
@@ -8486,7 +8486,7 @@
 #list_surround #more70259::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "AUTHOR" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more70259::after {content:"Mushoku Tensei: Isekai Ittara Honki Dasu" "\A " "Mushoku Tensei: Jobless Reincarnation" "\A " "無職転生 ～異世界行ったら本気だす～" "\A " "—" "\A " "Fantasy" "\A " "Isekai, Reincarnation, Seinen" "\A " "Fujikawa, Yuka, Rifujin na Magonote" "\A " "Manga" "\A " "8.07 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more70259::after {content:"Mushoku Tensei: Isekai Ittara Honki Dasu" "\A " "Mushoku Tensei: Jobless Reincarnation" "\A " "無職転生 ～異世界行ったら本気だす～" "\A " "—" "\A " "Fantasy" "\A " "Isekai, Reincarnation, Seinen" "\A " "Fujikawa, Yuka, Rifujin na Magonote" "\A " "Manga" "\A " "8.06 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* manga 70261 */
@@ -8726,7 +8726,7 @@
 #list_surround #more119536::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "AUTHOR" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more119536::after {content:"Obake Ningyou" "\A " "Monster Prop" "\A " "お化け人形" "\A " "—" "\A " "Horror" "\A " "—" "\A " "Itou, Junji" "\A " "One-shot · 1 chapters" "\A " "6.70 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more119536::after {content:"Obake Ningyou" "\A " "Monster Prop" "\A " "お化け人形" "\A " "—" "\A " "Horror" "\A " "—" "\A " "Itou, Junji" "\A " "One-shot · 1 chapters" "\A " "6.72 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* manga 121496 */
@@ -8806,7 +8806,7 @@
 #list_surround #more130216::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "AUTHOR" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more130216::after {content:"Tomb Raider King" "\A " "Tomb Raider King" "\A " "도굴왕" "\A " "Dogul-wang" "\A " "Action, Adventure, Fantasy" "\A " "Time Travel" "\A " "Sanji Jiksong, 3B2S" "\A " "Manhwa · 412 chapters" "\A " "7.36 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more130216::after {content:"Tomb Raider King" "\A " "Tomb Raider King" "\A " "도굴왕" "\A " "Dogul-wang" "\A " "Action, Adventure, Fantasy" "\A " "Time Travel" "\A " "Sanji Jiksong, 3B2S" "\A " "Manhwa · 412 chapters" "\A " "7.35 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* manga 131334 */
@@ -8822,7 +8822,7 @@
 #list_surround #more131334::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "AUTHOR" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more131334::after {content:"Sakamoto Days" "\A " "Sakamoto Days" "\A " "SAKAMOTO DAYS" "\A " "—" "\A " "Action, Comedy" "\A " "Shounen" "\A " "Suzuki, Yuuto" "\A " "Manga" "\A " "8.05 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more131334::after {content:"Sakamoto Days" "\A " "Sakamoto Days" "\A " "SAKAMOTO DAYS" "\A " "—" "\A " "Action, Comedy" "\A " "Shounen" "\A " "Suzuki, Yuuto" "\A " "Manga · 284 chapters · 31 volumes" "\A " "8.02 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* manga 132214 */
@@ -8854,7 +8854,7 @@
 #list_surround #more132247::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "AUTHOR" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more132247::after {content:"A Returner's Magic Should Be Special" "\A " "A Returner's Magic Should Be Special" "\A " "귀환자의 마법은 특별해야 합니다" "\A " "Gwihwanja-ui Mabeop-eun Teukbyeol-haeya Hamnida" "\A " "Action, Fantasy" "\A " "School, Time Travel" "\A " "Yu, So-nan, Uk-jakga" "\A " "Manhwa · 268 chapters" "\A " "7.60 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more132247::after {content:"A Returner's Magic Should Be Special" "\A " "A Returner's Magic Should Be Special" "\A " "귀환자의 마법은 특별해야 합니다" "\A " "Gwihwanja-ui Mabeop-eun Teukbyeol-haeya Hamnida" "\A " "Action, Fantasy" "\A " "School, Time Travel" "\A " "Yu, So-nan, Uk-jakga" "\A " "Manhwa · 268 chapters" "\A " "7.61 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* manga 135496 */
@@ -8870,7 +8870,7 @@
 #list_surround #more135496::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "AUTHOR" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more135496::after {content:"Dandadan" "\A " "Dandadan" "\A " "ダンダダン" "\A " "—" "\A " "Action, Comedy, Supernatural" "\A " "Shounen" "\A " "Tatsu, Yukinobu" "\A " "Manga" "\A " "8.37 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more135496::after {content:"Dandadan" "\A " "Dandadan" "\A " "ダンダダン" "\A " "—" "\A " "Action, Comedy, Supernatural" "\A " "Shounen" "\A " "Tatsu, Yukinobu" "\A " "Manga" "\A " "8.36 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* manga 139629 */
@@ -8918,7 +8918,7 @@
 #list_surround #more143441::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "AUTHOR" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more143441::after {content:"Omniscient Reader's Viewpoint" "\A " "Omniscient Reader's Viewpoint" "\A " "전지적 독자 시점" "\A " "Jeonjijeok Dokja Sijeom" "\A " "Action, Adventure, Fantasy" "\A " "Urban Fantasy" "\A " "sing N song, BlackBox" "\A " "Novel · 105 chapters · 20 volumes" "\A " "9.04 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more143441::after {content:"Omniscient Reader's Viewpoint" "\A " "Omniscient Reader's Viewpoint" "\A " "전지적 독자 시점" "\A " "Jeonjijeok Dokja Sijeom" "\A " "Action, Adventure, Fantasy" "\A " "Urban Fantasy" "\A " "sing N song, BlackBox" "\A " "Novel · 105 chapters · 20 volumes" "\A " "9.03 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* manga 144180 */
@@ -8950,7 +8950,7 @@
 #list_surround #more144267::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "AUTHOR" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more144267::after {content:"Kaoru Hana wa Rin to Saku" "\A " "The Fragrant Flower Blooms with Dignity" "\A " "薫る花は凛と咲く" "\A " "The Fragrant Flowers Bloom with Dignity" "\A " "Drama, Romance" "\A " "School" "\A " "Mikami, Saka" "\A " "Manga" "\A " "8.76 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more144267::after {content:"Kaoru Hana wa Rin to Saku" "\A " "The Fragrant Flower Blooms with Dignity" "\A " "薫る花は凛と咲く" "\A " "The Fragrant Flowers Bloom with Dignity" "\A " "Drama, Romance" "\A " "School" "\A " "Mikami, Saka" "\A " "Manga" "\A " "8.75 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* manga 146211 */
@@ -8998,7 +8998,7 @@
 #list_surround #more147392::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "AUTHOR" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more147392::after {content:"I'm the Max-Level Newbie" "\A " "I'm the Max-Level Newbie" "\A " "나 혼자 만렙 뉴비" "\A " "Solo Max-Level Newbie, Na Honja Man-Level Newbie" "\A " "Action, Fantasy" "\A " "—" "\A " "Maslow, Swing Bat" "\A " "Manhwa" "\A " "7.67 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more147392::after {content:"I'm the Max-Level Newbie" "\A " "I'm the Max-Level Newbie" "\A " "나 혼자 만렙 뉴비" "\A " "Solo Max-Level Newbie, Na Honja Man-Level Newbie" "\A " "Action, Fantasy" "\A " "—" "\A " "Maslow, Swing Bat" "\A " "Manhwa" "\A " "7.66 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* manga 148009 */
@@ -9030,7 +9030,7 @@
 #list_surround #more148659::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "AUTHOR" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more148659::after {content:"My 990 Thousand Past Lives Help Me" "\A " "My 990 Thousand Past Lives Help Me" "\A " "99만 전생이 날 도와줘" "\A " "990k Ex-Life Hunter, 99-man Jeonsaeng-i Nal Dowajwo" "\A " "Action, Fantasy" "\A " "—" "\A " "Maru Gongbang, Chimnyakja" "\A " "Manhwa · 111 chapters" "\A " "6.16 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more148659::after {content:"My 990 Thousand Past Lives Help Me" "\A " "My 990 Thousand Past Lives Help Me" "\A " "99만 전생이 날 도와줘" "\A " "990k Ex-Life Hunter, 99-man Jeonsaeng-i Nal Dowajwo" "\A " "Action, Fantasy" "\A " "—" "\A " "Maru Gongbang, Chimnyakja" "\A " "Manhwa · 111 chapters" "\A " "6.15 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* manga 160303 */
@@ -9046,7 +9046,7 @@
 #list_surround #more160303::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "AUTHOR" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more160303::after {content:"Koori no Jouheki" "\A " "The Ramparts of Ice" "\A " "氷の城壁" "\A " "—" "\A " "Drama, Romance" "\A " "School" "\A " "Agasawa, Koucha" "\A " "Manga · 117 chapters · 14 volumes" "\A " "8.67 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more160303::after {content:"Koori no Jouheki" "\A " "The Ramparts of Ice" "\A " "氷の城壁" "\A " "—" "\A " "Drama, Romance" "\A " "School" "\A " "Agasawa, Koucha" "\A " "Manga · 117 chapters · 14 volumes" "\A " "8.66 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* manga 162032 */
@@ -9062,7 +9062,7 @@
 #list_surround #more162032::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "AUTHOR" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more162032::after {content:"Guimi Zhi Zhu" "\A " "Lord of Mysteries" "\A " "诡秘之主" "\A " "Lord of the Mysteries" "\A " "Action, Fantasy, Mystery, Suspense" "\A " "Isekai, Urban Fantasy" "\A " "Ai Qianshui de Wuzei" "\A " "Novel · 366 chapters · 18 volumes" "\A " "9.20 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more162032::after {content:"Guimi Zhi Zhu" "\A " "Lord of Mysteries" "\A " "诡秘之主" "\A " "Lord of the Mysteries" "\A " "Action, Fantasy, Mystery, Suspense" "\A " "Isekai, Urban Fantasy" "\A " "Ai Qianshui de Wuzei" "\A " "Novel · 366 chapters · 18 volumes" "\A " "9.19 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* manga 162479 */
@@ -9078,7 +9078,7 @@
 #list_surround #more162479::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "AUTHOR" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more162479::after {content:"Kagurabachi" "\A " "Kagurabachi" "\A " "カグラバチ" "\A " "—" "\A " "Action, Fantasy" "\A " "Gore, Urban Fantasy, Shounen" "\A " "Hokazono, Takeru" "\A " "Manga" "\A " "8.08 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more162479::after {content:"Kagurabachi" "\A " "Kagurabachi" "\A " "カグラバチ" "\A " "—" "\A " "Action, Fantasy" "\A " "Gore, Urban Fantasy, Shounen" "\A " "Hokazono, Takeru" "\A " "Manga" "\A " "8.09 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* manga 163232 */
@@ -9110,7 +9110,7 @@
 #list_surround #more163455::before {content:"TITLE" "\A " "ALTERNATIVE NAME" "\A " "JAPANESE" "\A " "OTHER NAMES" "\A " "GENRES" "\A " "THEMES" "\A " "AUTHOR" "\A " "FORMAT" "\A " "MAL SCORE";display:block;position:absolute;left:218px;top:17px;
  width:140px;color:#ef8190;font:900 10px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.8px;
  white-space:pre;text-transform:uppercase;pointer-events:none;}
-#list_surround #more163455::after {content:"Phantom Busters" "\A " "Phantom Busters" "\A " "ファントムバスターズ" "\A " "—" "\A " "Comedy, Supernatural" "\A " "School, Shounen" "\A " "shoco" "\A " "Manga" "\A " "8.25 / 10";display:block;position:absolute;left:372px;top:17px;
+#list_surround #more163455::after {content:"Phantom Busters" "\A " "Phantom Busters" "\A " "ファントムバスターズ" "\A " "—" "\A " "Comedy, Supernatural" "\A " "School, Shounen" "\A " "shoco" "\A " "Manga" "\A " "8.24 / 10";display:block;position:absolute;left:372px;top:17px;
  width:calc(100% - 396px);color:#e9e2e4;font:400 12px/25px 'Barlow Semi Condensed',sans-serif;letter-spacing:.1px;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;text-align:left;text-transform:none;pointer-events:none;}
 /* manga 173944 */
