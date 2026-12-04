@@ -158,7 +158,7 @@ body:has(#list_surround a.animetitle[href*="/anime/"]) #list_surround #more226::
  letter-spacing:.55px;white-space:pre;overflow:hidden;text-overflow:ellipsis;
  pointer-events:none;}
 body:has(#list_surround a.animetitle[href*="/anime/"]) #list_surround #more226::after {
- content:"Elfen Lied" "\A " "Elfen Lied" "\A " "エルフェンリート" "\A " "Elfen Song, Elfic Song, Elf Song" "\A " "Action, Drama, Horror, Romance, Suspense" "\A " "Gore, Psychological, Super Power, Seinen" "\A " "Arms" "\A " "TV · 13 episodes · 2004 · summer" "\A " "7.45 / 10";
+ content:"Elfen Lied" "\A " "Elfen Lied" "\A " "エルフェンリート" "\A " "Elfen Song, Elfenlied, Elfic Song, Elf Song" "\A " "Action, Drama, Horror, Romance, Suspense" "\A " "Gore, Psychological, Super Power, Seinen" "\A " "Arms" "\A " "TV · 13 episodes · 2004 · summer" "\A " "7.45 / 10";
  position:absolute;top:19px;left:316px;width:calc(100% - 334px);
  display:block;color:#f3edf5;font:400 11px/25px Inter,Arial,sans-serif;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;
@@ -644,7 +644,7 @@ body:has(#list_surround a.animetitle[href*="/anime/"]) #list_surround #more8460:
  letter-spacing:.55px;white-space:pre;overflow:hidden;text-overflow:ellipsis;
  pointer-events:none;}
 body:has(#list_surround a.animetitle[href*="/anime/"]) #list_surround #more8460::after {
- content:"Mirai Nikki" "\A " "The Future Diary OVA" "\A " "未来日記" "\A " "Mirai Nikki OVA" "\A " "Action, Supernatural, Suspense" "\A " "High Stakes Game, Survival, Shounen" "\A " "asread." "\A " "OVA · 1 episodes" "\A " "7.18 / 10";
+ content:"Mirai Nikki" "\A " "The Future Diary OVA" "\A " "未来日記" "\A " "Mirai Nikki OVA" "\A " "Action, Supernatural, Suspense" "\A " "High Stakes Game, Survival, Shounen" "\A " "asread." "\A " "OVA · 1 episodes" "\A " "7.17 / 10";
  position:absolute;top:19px;left:316px;width:calc(100% - 334px);
  display:block;color:#f3edf5;font:400 11px/25px Inter,Arial,sans-serif;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;
@@ -1130,7 +1130,7 @@ body:has(#list_surround a.animetitle[href*="/anime/"]) #list_surround #more22199
  letter-spacing:.55px;white-space:pre;overflow:hidden;text-overflow:ellipsis;
  pointer-events:none;}
 body:has(#list_surround a.animetitle[href*="/anime/"]) #list_surround #more22199::after {
- content:"Akame ga Kill!" "\A " "Akame ga Kill!" "\A " "アカメが斬る！" "\A " "Akame ga Kiru!" "\A " "Action, Fantasy" "\A " "Gore, Shounen" "\A " "White Fox" "\A " "TV · 24 episodes · 2014 · summer" "\A " "7.48 / 10";
+ content:"Akame ga Kill!" "\A " "Akame ga Kill!" "\A " "アカメが斬る！" "\A " "Akame ga Kiru!, AgK" "\A " "Action, Fantasy" "\A " "Gore, Shounen" "\A " "White Fox" "\A " "TV · 24 episodes · 2014 · summer" "\A " "7.49 / 10";
  position:absolute;top:19px;left:316px;width:calc(100% - 334px);
  display:block;color:#f3edf5;font:400 11px/25px Inter,Arial,sans-serif;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;
@@ -1373,7 +1373,7 @@ body:has(#list_surround a.animetitle[href*="/anime/"]) #list_surround #more31240
  letter-spacing:.55px;white-space:pre;overflow:hidden;text-overflow:ellipsis;
  pointer-events:none;}
 body:has(#list_surround a.animetitle[href*="/anime/"]) #list_surround #more31240::after {
- content:"Re:Zero kara Hajimeru Isekai Seikatsu" "\A " "Re:ZERO -Starting Life in Another World-" "\A " "Re:ゼロから始める異世界生活" "\A " "Re: Life in a different world from zero, ReZero" "\A " "Drama, Fantasy, Suspense" "\A " "Isekai, Psychological, Time Travel" "\A " "White Fox" "\A " "TV · 25 episodes · 2016 · spring" "\A " "8.25 / 10";
+ content:"Re:Zero kara Hajimeru Isekai Seikatsu" "\A " "Re:ZERO -Starting Life in Another World-" "\A " "Re:ゼロから始める異世界生活" "\A " "Re: Life in a different world from zero, ReZero" "\A " "Drama, Fantasy, Suspense" "\A " "Isekai, Psychological, Time Travel" "\A " "White Fox" "\A " "TV · 25 episodes · 2016 · spring" "\A " "8.26 / 10";
  position:absolute;top:19px;left:316px;width:calc(100% - 334px);
  display:block;color:#f3edf5;font:400 11px/25px Inter,Arial,sans-serif;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;
@@ -1535,7 +1535,7 @@ body:has(#list_surround a.animetitle[href*="/anime/"]) #list_surround #more34537
  letter-spacing:.55px;white-space:pre;overflow:hidden;text-overflow:ellipsis;
  pointer-events:none;}
 body:has(#list_surround a.animetitle[href*="/anime/"]) #list_surround #more34537::after {
- content:"Yoru wa Mijikashi Arukeyo Otome" "\A " "Night Is Short, Walk on Girl" "\A " "夜は短し歩けよ乙女" "\A " "—" "\A " "Comedy, Romance" "\A " "Adult Cast" "\A " "Science SARU" "\A " "Movie · 1 episodes" "\A " "8.18 / 10";
+ content:"Yoru wa Mijikashi Arukeyo Otome" "\A " "The Night Is Short, Walk on Girl" "\A " "夜は短し歩けよ乙女" "\A " "—" "\A " "Comedy, Romance" "\A " "Adult Cast" "\A " "Science SARU" "\A " "Movie · 1 episodes" "\A " "8.18 / 10";
  position:absolute;top:19px;left:316px;width:calc(100% - 334px);
  display:block;color:#f3edf5;font:400 11px/25px Inter,Arial,sans-serif;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;
@@ -1643,7 +1643,7 @@ body:has(#list_surround a.animetitle[href*="/anime/"]) #list_surround #more35737
  letter-spacing:.55px;white-space:pre;overflow:hidden;text-overflow:ellipsis;
  pointer-events:none;}
 body:has(#list_surround a.animetitle[href*="/anime/"]) #list_surround #more35737::after {
- content:"Pluto" "\A " "Pluto" "\A " "プルートウ" "\A " "—" "\A " "Action, Mystery, Sci-Fi, Suspense" "\A " "Detective, Psychological, Seinen" "\A " "Studio M2" "\A " "ONA · 8 episodes" "\A " "8.44 / 10";
+ content:"Pluto" "\A " "Pluto" "\A " "プルートウ" "\A " "—" "\A " "Action, Mystery, Sci-Fi, Suspense" "\A " "Detective, Psychological, Seinen" "\A " "Studio M2" "\A " "ONA · 8 episodes" "\A " "8.43 / 10";
  position:absolute;top:19px;left:316px;width:calc(100% - 334px);
  display:block;color:#f3edf5;font:400 11px/25px Inter,Arial,sans-serif;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;
@@ -1670,7 +1670,7 @@ body:has(#list_surround a.animetitle[href*="/anime/"]) #list_surround #more36124
  letter-spacing:.55px;white-space:pre;overflow:hidden;text-overflow:ellipsis;
  pointer-events:none;}
 body:has(#list_surround a.animetitle[href*="/anime/"]) #list_surround #more36124::after {
- content:"Itou Junji: Collection" "\A " "Junji Ito Collection" "\A " "伊藤潤二「コレクション」" "\A " "—" "\A " "Drama, Horror, Mystery, Supernatural, Suspense" "\A " "Psychological" "\A " "Studio Deen" "\A " "TV · 12 episodes · 2018 · winter" "\A " "6.60 / 10";
+ content:"Itou Junji: Collection" "\A " "Junji Ito Collection" "\A " "伊藤潤二「コレクション」" "\A " "—" "\A " "Drama, Horror, Mystery, Supernatural, Suspense" "\A " "Psychological" "\A " "Studio Deen" "\A " "TV · 12 episodes · 2018 · winter" "\A " "6.61 / 10";
  position:absolute;top:19px;left:316px;width:calc(100% - 334px);
  display:block;color:#f3edf5;font:400 11px/25px Inter,Arial,sans-serif;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;
@@ -1859,7 +1859,7 @@ body:has(#list_surround a.animetitle[href*="/anime/"]) #list_surround #more38668
  letter-spacing:.55px;white-space:pre;overflow:hidden;text-overflow:ellipsis;
  pointer-events:none;}
 body:has(#list_surround a.animetitle[href*="/anime/"]) #list_surround #more38668::after {
- content:"Dorohedoro" "\A " "Dorohedoro" "\A " "ドロヘドロ" "\A " "—" "\A " "Action, Comedy, Fantasy, Horror" "\A " "Gore, Seinen" "\A " "MAPPA" "\A " "TV · 12 episodes · 2020 · winter" "\A " "8.05 / 10";
+ content:"Dorohedoro" "\A " "Dorohedoro" "\A " "ドロヘドロ" "\A " "—" "\A " "Action, Comedy, Fantasy, Horror" "\A " "Adult Cast, Gore, Seinen" "\A " "MAPPA" "\A " "TV · 12 episodes · 2020 · winter" "\A " "8.05 / 10";
  position:absolute;top:19px;left:316px;width:calc(100% - 334px);
  display:block;color:#f3edf5;font:400 11px/25px Inter,Arial,sans-serif;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;
@@ -1886,7 +1886,7 @@ body:has(#list_surround a.animetitle[href*="/anime/"]) #list_surround #more38815
  letter-spacing:.55px;white-space:pre;overflow:hidden;text-overflow:ellipsis;
  pointer-events:none;}
 body:has(#list_surround a.animetitle[href*="/anime/"]) #list_surround #more38815::after {
- content:"Aggressive Retsuko: We Wish You a Metal Christmas" "\A " "Aggretsuko: We Wish You a Metal Christmas" "\A " "アグレッシブ烈子: We Wish You a Metal Christmas" "\A " "Aggretsuko: We Wish You a Metal Christmas" "\A " "Comedy" "\A " "Anthropomorphic" "\A " "Fanworks" "\A " "ONA · 1 episodes" "\A " "7.23 / 10";
+ content:"Aggressive Retsuko: We Wish You a Metal Christmas" "\A " "Aggretsuko: We Wish You a Metal Christmas" "\A " "アグレッシブ烈子: We Wish You a Metal Christmas" "\A " "Aggretsuko: We Wish You a Metal Christmas" "\A " "Comedy" "\A " "Anthropomorphic" "\A " "Fanworks" "\A " "ONA · 1 episodes" "\A " "7.22 / 10";
  position:absolute;top:19px;left:316px;width:calc(100% - 334px);
  display:block;color:#f3edf5;font:400 11px/25px Inter,Arial,sans-serif;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;
@@ -2453,7 +2453,7 @@ body:has(#list_surround a.animetitle[href*="/anime/"]) #list_surround #more48736
  letter-spacing:.55px;white-space:pre;overflow:hidden;text-overflow:ellipsis;
  pointer-events:none;}
 body:has(#list_surround a.animetitle[href*="/anime/"]) #list_surround #more48736::after {
- content:"Sono Bisque Doll wa Koi wo Suru" "\A " "My Dress-Up Darling" "\A " "その着せ替え人形は恋をする" "\A " "Sono Kisekae Ningyou wa Koi wo Suru, KiseKoi" "\A " "Romance" "\A " "Otaku Culture, School, Seinen" "\A " "CloverWorks" "\A " "TV · 12 episodes · 2022 · winter" "\A " "8.12 / 10";
+ content:"Sono Bisque Doll wa Koi wo Suru" "\A " "My Dress-Up Darling" "\A " "その着せ替え人形は恋をする" "\A " "Sono Kisekae Ningyou wa Koi wo Suru, KiseKoi" "\A " "Romance" "\A " "Otaku Culture, School, Seinen" "\A " "CloverWorks" "\A " "TV · 12 episodes · 2022 · winter" "\A " "8.11 / 10";
  position:absolute;top:19px;left:316px;width:calc(100% - 334px);
  display:block;color:#f3edf5;font:400 11px/25px Inter,Arial,sans-serif;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;
@@ -2669,7 +2669,7 @@ body:has(#list_surround a.animetitle[href*="/anime/"]) #list_surround #more51009
  letter-spacing:.55px;white-space:pre;overflow:hidden;text-overflow:ellipsis;
  pointer-events:none;}
 body:has(#list_surround a.animetitle[href*="/anime/"]) #list_surround #more51009::after {
- content:"Jujutsu Kaisen 2nd Season" "\A " "Jujutsu Kaisen Season 2" "\A " "呪術廻戦 懐玉・玉折／渋谷事変" "\A " "Jujutsu Kaisen: Kaigyoku Gyokusetsu, Jujutsu Kaisen: Shibuya Jihen, Jujutsu Kaisen: Hidden Inventory Arc, Jujutsu Kaisen: Shibuya Incident Arc" "\A " "Action, Supernatural" "\A " "Gore, School, Shounen" "\A " "MAPPA" "\A " "TV · 23 episodes · 2023 · summer" "\A " "8.69 / 10";
+ content:"Jujutsu Kaisen 2nd Season" "\A " "Jujutsu Kaisen Season 2" "\A " "呪術廻戦 懐玉・玉折／渋谷事変" "\A " "Jujutsu Kaisen: Kaigyoku Gyokusetsu, Jujutsu Kaisen: Shibuya Jihen, Jujutsu Kaisen: Hidden Inventory Arc, Jujutsu Kaisen: Shibuya Incident Arc" "\A " "Action, Supernatural" "\A " "Gore, School, Shounen" "\A " "MAPPA" "\A " "TV · 23 episodes · 2023 · summer" "\A " "8.68 / 10";
  position:absolute;top:19px;left:316px;width:calc(100% - 334px);
  display:block;color:#f3edf5;font:400 11px/25px Inter,Arial,sans-serif;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;
@@ -2858,7 +2858,7 @@ body:has(#list_surround a.animetitle[href*="/anime/"]) #list_surround #more53447
  letter-spacing:.55px;white-space:pre;overflow:hidden;text-overflow:ellipsis;
  pointer-events:none;}
 body:has(#list_surround a.animetitle[href*="/anime/"]) #list_surround #more53447::after {
- content:"Tu Bian Yingxiong X" "\A " "To Be Hero X" "\A " "凸变英雄X" "\A " "—" "\A " "Action" "\A " "Super Power" "\A " "Pb Animation, LAN Studio, Paper Plane Animation Studio" "\A " "ONA · 24 episodes" "\A " "8.66 / 10";
+ content:"Tu Bian Yingxiong X" "\A " "To Be Hero X" "\A " "凸变英雄X" "\A " "—" "\A " "Action" "\A " "Super Power" "\A " "Pb Animation, LAN Studio, Paper Plane Animation Studio" "\A " "ONA · 24 episodes" "\A " "8.65 / 10";
  position:absolute;top:19px;left:316px;width:calc(100% - 334px);
  display:block;color:#f3edf5;font:400 11px/25px Inter,Arial,sans-serif;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;
@@ -3020,7 +3020,7 @@ body:has(#list_surround a.animetitle[href*="/anime/"]) #list_surround #more57334
  letter-spacing:.55px;white-space:pre;overflow:hidden;text-overflow:ellipsis;
  pointer-events:none;}
 body:has(#list_surround a.animetitle[href*="/anime/"]) #list_surround #more57334::after {
- content:"Dandadan" "\A " "Dan Da Dan" "\A " "ダンダダン" "\A " "—" "\A " "Action, Comedy, Supernatural" "\A " "Shounen" "\A " "Science SARU" "\A " "TV · 12 episodes · 2024 · fall" "\A " "8.38 / 10";
+ content:"Dandadan" "\A " "Dan Da Dan" "\A " "ダンダダン" "\A " "—" "\A " "Action, Comedy, Supernatural" "\A " "Shounen" "\A " "Science SARU" "\A " "TV · 12 episodes · 2024 · fall" "\A " "8.37 / 10";
  position:absolute;top:19px;left:316px;width:calc(100% - 334px);
  display:block;color:#f3edf5;font:400 11px/25px Inter,Arial,sans-serif;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;
@@ -3047,7 +3047,7 @@ body:has(#list_surround a.animetitle[href*="/anime/"]) #list_surround #more57658
  letter-spacing:.55px;white-space:pre;overflow:hidden;text-overflow:ellipsis;
  pointer-events:none;}
 body:has(#list_surround a.animetitle[href*="/anime/"]) #list_surround #more57658::after {
- content:"Jujutsu Kaisen: Shimetsu Kaiyuu - Zenpen" "\A " "Jujutsu Kaisen: The Culling Game Part 1" "\A " "呪術廻戦 「死滅回游 前編」" "\A " "Jujutsu Kaisen 3rd Season" "\A " "Action, Supernatural" "\A " "Shounen" "\A " "MAPPA" "\A " "TV · 12 episodes · 2026 · winter" "\A " "8.58 / 10";
+ content:"Jujutsu Kaisen: Shimetsu Kaiyuu - Zenpen" "\A " "Jujutsu Kaisen: The Culling Game Part 1" "\A " "呪術廻戦 「死滅回游 前編」" "\A " "Jujutsu Kaisen 3rd Season" "\A " "Action, Supernatural" "\A " "Shounen" "\A " "MAPPA" "\A " "TV · 12 episodes · 2026 · winter" "\A " "8.57 / 10";
  position:absolute;top:19px;left:316px;width:calc(100% - 334px);
  display:block;color:#f3edf5;font:400 11px/25px Inter,Arial,sans-serif;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;
@@ -3074,7 +3074,7 @@ body:has(#list_surround a.animetitle[href*="/anime/"]) #list_surround #more57779
  letter-spacing:.55px;white-space:pre;overflow:hidden;text-overflow:ellipsis;
  pointer-events:none;}
 body:has(#list_surround a.animetitle[href*="/anime/"]) #list_surround #more57779::after {
- content:"Dorohedoro Season 2" "\A " "Dorohedoro Season 2" "\A " "ドロヘドロ Season2" "\A " "—" "\A " "Action, Comedy, Fantasy, Horror" "\A " "Gore, Seinen" "\A " "MAPPA" "\A " "ONA · 11 episodes" "\A " "8.45 / 10";
+ content:"Dorohedoro Season 2" "\A " "Dorohedoro Season 2" "\A " "ドロヘドロ Season2" "\A " "—" "\A " "Action, Comedy, Fantasy, Horror" "\A " "Adult Cast, Gore, Seinen" "\A " "MAPPA" "\A " "ONA · 11 episodes" "\A " "8.44 / 10";
  position:absolute;top:19px;left:316px;width:calc(100% - 334px);
  display:block;color:#f3edf5;font:400 11px/25px Inter,Arial,sans-serif;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;
@@ -3182,7 +3182,7 @@ body:has(#list_surround a.animetitle[href*="/anime/"]) #list_surround #more59047
  letter-spacing:.55px;white-space:pre;overflow:hidden;text-overflow:ellipsis;
  pointer-events:none;}
 body:has(#list_surround a.animetitle[href*="/anime/"]) #list_surround #more59047::after {
- content:"Tamon-kun Ima Docchi!?" "\A " "Tamon's B-Side" "\A " "多聞くん今どっち!?" "\A " "Tamon's B-Side, Which Face Does Tamon Have Now?" "\A " "Comedy, Romance" "\A " "Idols (Male), Shoujo" "\A " "J.C.Staff" "\A " "TV · 13 episodes · 2026 · winter" "\A " "7.80 / 10";
+ content:"Tamon-kun Ima Docchi!?" "\A " "Tamon's B-Side" "\A " "多聞くん今どっち!?" "\A " "Tamon's B-Side, Which Face Does Tamon Have Now?" "\A " "Comedy, Romance" "\A " "Idols (Male), Shoujo" "\A " "J.C.Staff" "\A " "TV · 13 episodes · 2026 · winter" "\A " "7.79 / 10";
  position:absolute;top:19px;left:316px;width:calc(100% - 334px);
  display:block;color:#f3edf5;font:400 11px/25px Inter,Arial,sans-serif;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;
@@ -3236,7 +3236,7 @@ body:has(#list_surround a.animetitle[href*="/anime/"]) #list_surround #more59845
  letter-spacing:.55px;white-space:pre;overflow:hidden;text-overflow:ellipsis;
  pointer-events:none;}
 body:has(#list_surround a.animetitle[href*="/anime/"]) #list_surround #more59845::after {
- content:"Kaoru Hana wa Rin to Saku" "\A " "The Fragrant Flower Blooms with Dignity" "\A " "薫る花は凛と咲く" "\A " "The Fragrant Flowers Bloom with Dignity" "\A " "Drama, Romance" "\A " "School" "\A " "CloverWorks" "\A " "TV · 13 episodes · 2025 · summer" "\A " "8.46 / 10";
+ content:"Kaoru Hana wa Rin to Saku" "\A " "The Fragrant Flower Blooms with Dignity" "\A " "薫る花は凛と咲く" "\A " "The Fragrant Flowers Bloom with Dignity" "\A " "Drama, Romance" "\A " "School" "\A " "CloverWorks" "\A " "TV · 13 episodes · 2025 · summer" "\A " "8.45 / 10";
  position:absolute;top:19px;left:316px;width:calc(100% - 334px);
  display:block;color:#f3edf5;font:400 11px/25px Inter,Arial,sans-serif;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;
@@ -3263,7 +3263,7 @@ body:has(#list_surround a.animetitle[href*="/anime/"]) #list_surround #more59978
  letter-spacing:.55px;white-space:pre;overflow:hidden;text-overflow:ellipsis;
  pointer-events:none;}
 body:has(#list_surround a.animetitle[href*="/anime/"]) #list_surround #more59978::after {
- content:"Sousou no Frieren 2nd Season" "\A " "Frieren: Beyond Journey's End Season 2" "\A " "葬送のフリーレン 第2期" "\A " "Frieren at the Funeral Season 2" "\A " "Adventure, Drama, Fantasy" "\A " "Shounen" "\A " "Madhouse" "\A " "TV · 10 episodes · 2026 · winter" "\A " "8.84 / 10";
+ content:"Sousou no Frieren 2nd Season" "\A " "Frieren: Beyond Journey's End Season 2" "\A " "葬送のフリーレン 第2期" "\A " "Frieren at the Funeral Season 2" "\A " "Adventure, Drama, Fantasy" "\A " "Shounen" "\A " "Madhouse" "\A " "TV · 10 episodes · 2026 · winter" "\A " "8.83 / 10";
  position:absolute;top:19px;left:316px;width:calc(100% - 334px);
  display:block;color:#f3edf5;font:400 11px/25px Inter,Arial,sans-serif;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;
@@ -3290,7 +3290,7 @@ body:has(#list_surround a.animetitle[href*="/anime/"]) #list_surround #more60058
  letter-spacing:.55px;white-space:pre;overflow:hidden;text-overflow:ellipsis;
  pointer-events:none;}
 body:has(#list_surround a.animetitle[href*="/anime/"]) #list_surround #more60058::after {
- content:"[Oshi no Ko] 3rd Season" "\A " "[Oshi No Ko] Season 3" "\A " "【推しの子】 第3期" "\A " "My Star Season 3" "\A " "Drama" "\A " "Reincarnation, Showbiz, Seinen" "\A " "Doga Kobo" "\A " "TV · 11 episodes · 2026 · winter" "\A " "8.67 / 10";
+ content:"[Oshi no Ko] 3rd Season" "\A " "[Oshi No Ko] Season 3" "\A " "【推しの子】 第3期" "\A " "My Star Season 3" "\A " "Drama" "\A " "Reincarnation, Showbiz, Seinen" "\A " "Doga Kobo" "\A " "TV · 11 episodes · 2026 · winter" "\A " "8.66 / 10";
  position:absolute;top:19px;left:316px;width:calc(100% - 334px);
  display:block;color:#f3edf5;font:400 11px/25px Inter,Arial,sans-serif;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;
@@ -3371,7 +3371,7 @@ body:has(#list_surround a.animetitle[href*="/anime/"]) #list_surround #more60543
  letter-spacing:.55px;white-space:pre;overflow:hidden;text-overflow:ellipsis;
  pointer-events:none;}
 body:has(#list_surround a.animetitle[href*="/anime/"]) #list_surround #more60543::after {
- content:"Dandadan 2nd Season" "\A " "Dan Da Dan Season 2" "\A " "ダンダダン 第2期" "\A " "—" "\A " "Action, Comedy, Supernatural" "\A " "Shounen" "\A " "Science SARU" "\A " "TV · 12 episodes · 2025 · summer" "\A " "8.37 / 10";
+ content:"Dandadan 2nd Season" "\A " "Dan Da Dan Season 2" "\A " "ダンダダン 第2期" "\A " "—" "\A " "Action, Comedy, Supernatural" "\A " "Shounen" "\A " "Science SARU" "\A " "TV · 12 episodes · 2025 · summer" "\A " "8.36 / 10";
  position:absolute;top:19px;left:316px;width:calc(100% - 334px);
  display:block;color:#f3edf5;font:400 11px/25px Inter,Arial,sans-serif;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;
@@ -3479,7 +3479,7 @@ body:has(#list_surround a.animetitle[href*="/manga/"]) #list_surround #more11953
  letter-spacing:.55px;white-space:pre;overflow:hidden;text-overflow:ellipsis;
  pointer-events:none;}
 body:has(#list_surround a.animetitle[href*="/manga/"]) #list_surround #more119536::after {
- content:"Obake Ningyou" "\A " "Monster Prop" "\A " "お化け人形" "\A " "—" "\A " "Horror" "\A " "—" "\A " "Itou, Junji" "\A " "One-shot · 1 chapters" "\A " "6.70 / 10";
+ content:"Obake Ningyou" "\A " "Monster Prop" "\A " "お化け人形" "\A " "—" "\A " "Horror" "\A " "—" "\A " "Itou, Junji" "\A " "One-shot · 1 chapters" "\A " "6.73 / 10";
  position:absolute;top:19px;left:316px;width:calc(100% - 334px);
  display:block;color:#f3edf5;font:400 11px/25px Inter,Arial,sans-serif;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;
@@ -3533,7 +3533,7 @@ body:has(#list_surround a.animetitle[href*="/manga/"]) #list_surround #more13133
  letter-spacing:.55px;white-space:pre;overflow:hidden;text-overflow:ellipsis;
  pointer-events:none;}
 body:has(#list_surround a.animetitle[href*="/manga/"]) #list_surround #more131334::after {
- content:"Sakamoto Days" "\A " "Sakamoto Days" "\A " "SAKAMOTO DAYS" "\A " "—" "\A " "Action, Comedy" "\A " "Shounen" "\A " "Suzuki, Yuuto" "\A " "Manga" "\A " "8.05 / 10";
+ content:"Sakamoto Days" "\A " "Sakamoto Days" "\A " "SAKAMOTO DAYS" "\A " "—" "\A " "Action, Comedy" "\A " "Shounen" "\A " "Suzuki, Yuuto" "\A " "Manga · 284 chapters · 31 volumes" "\A " "8.01 / 10";
  position:absolute;top:19px;left:316px;width:calc(100% - 334px);
  display:block;color:#f3edf5;font:400 11px/25px Inter,Arial,sans-serif;
  white-space:pre;overflow:hidden;text-overflow:ellipsis;
